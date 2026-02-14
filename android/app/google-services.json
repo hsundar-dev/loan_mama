@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "699214505529",
+    "project_id": "loan-mama-01",
+    "storage_bucket": "loan-mama-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:699214505529:android:48888d7e5eb5ecb83a0fe8",
+        "android_client_info": {
+          "package_name": "com.example.loan_mama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDG-hI9JAXi7OSTtBpHmBlcSBkcmODB2xM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
